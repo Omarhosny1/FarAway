@@ -32,7 +32,7 @@ const App = () => {
     if (confirm) setItem([])
   }
   return (
-    <div>
+    <div className="app">
       <Logo />
       <Form onHandleAdd={handleAddItem} />
       <PackingList Item={item} onHandleDelete={handleDeleteItem} onHandleChecked={handleCheckedItem} onClearList={handleClearItems} />
